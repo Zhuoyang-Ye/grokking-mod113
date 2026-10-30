@@ -1,0 +1,19 @@
+# training outputs (checkpoints are large and reproducible)
+runs/
+results_*/
+*.pt
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# local-only
+Claude outputs/
+*.zip
+runs_*.log
