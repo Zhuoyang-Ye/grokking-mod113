@@ -6,6 +6,8 @@ with 30% of pairs as training data. It memorizes quickly, generalizes much later
 ("grokking"), and the learned algorithm is reverse-engineered as Fourier-feature
 addition on a circle.
 
+**Interactive write-up: [zhuoyang-ye.github.io/grokking-mod113](https://zhuoyang-ye.github.io/grokking-mod113/)**
+
 ![Training curves](results/curves.png)
 
 ## Results
@@ -33,7 +35,8 @@ single key frequency.
 
 ![Example neurons](results/neurons.png)
 
-An interactive write-up with all figures is in `results/index.html` (open it in a browser).
+The interactive write-up is published with GitHub Pages from `docs/` at
+https://zhuoyang-ye.github.io/grokking-mod113/. Rebuild it with `python build_page.py`.
 
 ## Files
 
@@ -42,7 +45,7 @@ An interactive write-up with all figures is in `results/index.html` (open it in 
 | `model.py` | 1-layer transformer (no LayerNorm) written directly in PyTorch, plus the dataset |
 | `train.py` | Full-batch AdamW training with checkpoints every 250 epochs; runs on CPU, CUDA or Apple MPS |
 | `analysis.py` | Fourier analysis of embeddings and neurons, logit decomposition, ablations, progress measures |
-| `build_page.py` | Inlines `results/data.json` into `page_template.html` → `results/index.html` |
+| `build_page.py` | Inlines `results/data.json` into `page_template.html` → `results/index.html` and the GitHub Pages copy `docs/index.html` |
 | `bench.py` | Times training steps on each available device (CPU / MPS / CUDA) |
 
 ## Run
