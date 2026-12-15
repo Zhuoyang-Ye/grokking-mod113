@@ -59,6 +59,7 @@ h2 { font-size: 1.55rem; font-weight: 700; letter-spacing: -0.01em; }
 h3 { font-size: 1.05rem; font-weight: 700; }
 p { margin: 0; }
 .eyebrow { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.eyebrow a { color: inherit; text-underline-offset: 3px; }
 code, .mono { font-family: var(--mono); font-size: 0.86em; }
 code { background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 3px; }
 a { color: var(--train); }
@@ -118,11 +119,11 @@ footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rul
 <div class="wrap">
 <header class="hero">
   <div>
-    <p class="eyebrow">Mechanistic interpretability · replication</p>
+    <p class="eyebrow"><a href="https://zhuoyang-ye.github.io/toy-model-zoo/">Toy Model Zoo</a> · Entry 01</p>
     <h1>Grokking Mod 113</h1>
     <p class="lede">A one-layer transformer memorizes <span class="mono">(a + b) mod 113</span> in about <span data-k="t_mem"></span> epochs, then thousands of epochs later, with nothing changed but continued weight decay, suddenly generalizes. Opened up, it turns out to be doing addition by rotating points around a circle.</p>
     <p class="byline">Replicating Nanda et al. (2023), <i>Progress measures for grokking via mechanistic interpretability</i>. Trained from scratch on 2 CPU cores.</p>
-    <p class="links"><a href="https://github.com/Zhuoyang-Ye/grokking-mod113">Code on GitHub</a><span aria-hidden="true">·</span><a href="https://zhuoyang-ye.github.io/">Zhuoyang Ye</a></p>
+    <p class="links"><a href="https://github.com/Zhuoyang-Ye/grokking-mod113">Code on GitHub</a><span aria-hidden="true">·</span><a href="https://zhuoyang-ye.github.io/toy-model-zoo/">All entries</a><span aria-hidden="true">·</span><a href="https://zhuoyang-ye.github.io/">Zhuoyang Ye</a></p>
   </div>
   <svg id="dial" viewBox="-110 -110 220 220" role="img" aria-label="Clock dial with 113 positions illustrating modular addition"></svg>
 </header>

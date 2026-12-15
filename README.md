@@ -8,6 +8,8 @@ addition on a circle.
 
 **Interactive write-up: [zhuoyang-ye.github.io/grokking-mod113](https://zhuoyang-ye.github.io/grokking-mod113/)**
 
+This is entry 01 of [Toy Model Zoo](https://zhuoyang-ye.github.io/toy-model-zoo/), a series of small networks reverse-engineered end to end ([code](https://github.com/Zhuoyang-Ye/toy-model-zoo)).
+
 ![Training curves](results/curves.png)
 
 ## Results
