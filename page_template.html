@@ -131,7 +131,7 @@ footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rul
     <div class="fig"><div id="lossPlot" class="plot"></div></div>
     <div class="fig"><div id="accPlot" class="plot"></div></div>
   </div>
-  <p class="cap">Full-batch AdamW, lr 1e-3, weight decay 1.0, 30% train split. Loss on a log scale. The dashed line on the right panel is the total weight norm, which falls as the model swaps memorization for the algorithm.</p>
+  <p class="cap">Full-batch AdamW, lr 1e-3, weight decay 1.0, 30% train split. Loss on a log scale. The lower strip of the right panel is the total weight norm, which falls as the model swaps memorization for the algorithm.</p>
 </section>
 
 <section>
@@ -308,10 +308,10 @@ function drawAll() {
   Plotly.react("accPlot", [
     { x: ep, y: C.map(r => r.train_acc), name: "train acc", line: { color: css("--train"), width: 2 } },
     { x: ep, y: C.map(r => r.test_acc), name: "test acc", line: { color: css("--test"), width: 2 } },
-    { x: ep, y: C.map(r => r.weight_norm), name: "weight norm", yaxis: "y2", line: { color: css("--muted"), width: 1.5, dash: "dash" } },
-  ], layout({ xaxis: ax("epoch"), yaxis: ax("accuracy", { range: [0, 1.02] }),
-    yaxis2: { overlaying: "y", side: "right", showgrid: false, title: { text: "‖w‖", font: { size: 11 } }, linecolor: css("--rule") },
-    margin: { l: 56, r: 48, t: 30, b: 44 }, shapes: [vline(D.t_grok)] }), cfg);
+    { x: ep, y: C.map(r => r.weight_norm), name: "weight norm", xaxis: "x2", yaxis: "y2", showlegend: false, line: { color: css("--muted"), width: 2 } },
+  ], layout({ xaxis: ax("", { matches: "x2", showticklabels: false }), yaxis: ax("accuracy", { range: [0, 1.02], domain: [0.4, 1] }),
+    xaxis2: ax("epoch", { anchor: "y2" }), yaxis2: ax("‖w‖", { domain: [0, 0.3], anchor: "x2" }),
+    margin: { l: 56, r: 16, t: 30, b: 44 }, shapes: [vline(D.t_grok)] }), cfg);
 
   const ks = D.embed_norms.map((_, i) => i + 1);
   Plotly.react("embPlot", [{ type: "bar", x: ks, y: D.embed_norms,
